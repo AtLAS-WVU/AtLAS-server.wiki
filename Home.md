@@ -1,1 +1,1 @@
-Welcome to the AtLAS-server wiki!
+Welcome to the AtLAS-server wiki! Here you will find documentation detailing each of the AtLAS-server endpoints.
